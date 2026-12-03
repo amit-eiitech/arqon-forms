@@ -2,6 +2,15 @@
 
 ![Arqon Forms - Dynamic Forms for Laravel and Filament](docs/images/arqon-forms.png)
 
+[![Latest Version](https://img.shields.io/packagist/v/eii/arqon-forms?style=flat-square&color=blue)](https://packagist.org/packages/eii/arqon-forms)
+[![Total Downloads](https://img.shields.io/packagist/dt/eii/arqon-forms?style=flat-square&color=success)](https://packagist.org/packages/eii/arqon-forms)
+[![License](https://img.shields.io/packagist/l/eii/arqon-forms?style=flat-square)](https://packagist.org/packages/eii/arqon-forms)
+![PHP 8.3+](https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel 13](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Filament 5](https://img.shields.io/badge/Filament-5.x-FDAE4B?style=flat-square)
+![Livewire 4](https://img.shields.io/badge/Livewire-4.x-FB70A9?style=flat-square)
+[![GitHub Stars](https://img.shields.io/github/stars/amit-eiitech/arqon-forms?style=flat-square)](https://github.com/amit-eiitech/arqon-forms)
+
 A lightweight, modern dynamic form builder and submission manager for **Laravel 13** and **Filament 5**.
 
 Package: `eii/arqon-forms`  
@@ -22,6 +31,18 @@ Publisher: Eii Tech Solutions
 - **Native Submissions Management:** View and manage responses using Filament Infolists and structured data snapshots.
 - **Rate Limiting & Security:** Built-in per-IP rate limiting, honeypot field, and HMAC IP address hashing.
 - **Email Notifications:** Configurable submission alerts delivered synchronously or via queued background jobs.
+
+---
+
+## Screenshots
+
+![Arqon Forms - Forms list page](docs/images/screenshot-1.webp)
+![Arqon Forms - Forms edit page](docs/images/screenshot-2.webp)
+![Arqon Forms - Forms edit page](docs/images/screenshot-3.webp)
+![Arqon Forms - Forms edit page](docs/images/screenshot-4.webp)
+![Arqon Forms - Preview form](docs/images/screenshot-5.webp)
+![Arqon Forms - Published form](docs/images/screenshot-6.webp)
+![Arqon Forms - Form submissions](docs/images/screenshot-7.webp)
 
 ---
 
