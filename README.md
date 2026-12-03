@@ -299,5 +299,5 @@ This package is open-sourced software licensed under the [MIT License](LICENSE).
 
 From [Eii Tech Solutions](https://eiitechsolutions.com)
 
-If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/filament-turnstile)!
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/arqon-forms)!
 
