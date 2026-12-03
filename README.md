@@ -37,11 +37,17 @@ Publisher: Eii Tech Solutions
 ## Screenshots
 
 ![Arqon Forms - Forms list page](docs/images/screenshot-1.webp)
+
 ![Arqon Forms - Forms edit page](docs/images/screenshot-2.webp)
+
 ![Arqon Forms - Forms edit page](docs/images/screenshot-3.webp)
+
 ![Arqon Forms - Forms edit page](docs/images/screenshot-4.webp)
+
 ![Arqon Forms - Preview form](docs/images/screenshot-5.webp)
+
 ![Arqon Forms - Published form](docs/images/screenshot-6.webp)
+
 ![Arqon Forms - Form submissions](docs/images/screenshot-7.webp)
 
 ---
